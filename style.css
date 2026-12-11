@@ -37,51 +37,12 @@ hr {
     font-size: 1.5rem;
 }
 
-.dropdown {
-    position: relative;
+.input-field {
+    display: absolute;
+    margin: 0 auto;
 }
 
-.dropbtn {
-    display: block;
-    width: 83%;
-    background-color: #0ddd75;
-    color: rgb(0, 0, 0);
-    padding: 8px 40%;
-    margin: 0 auto;
-    align-self: center;
-    font-size: 16px;
-    border: none;
-    cursor: pointer;
+.subtext-p {
+    font-size: 0.75rem;
     font-family: "DM Sans", sans-serif;
-    transition: background-color 0.5s ease;
-}
-
-.dropdown-content {
-    display: none;
-    width: 83%;
-    margin: 0 auto;
-    left: 0;
-    right: 0;
-    background-color: #f9f9f9;
-    min-width: 200px;
-    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
-}
-
-.dropdown-content a {
-    color: black;
-    padding: 12px 16px;
-    text-decoration: none;
-    display: block;
-}
-
-.dropdown-content a:hover {
-    background-color: #f1f1f1
-}
-
-.dropdown:focus-within .dropdown-content {
-    display: block;
-}
-
-.dropdown:hover .dropbtn {
-    background-color: #3dd360;
 }
