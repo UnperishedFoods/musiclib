@@ -11,7 +11,7 @@
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=DotGothic16&display=swap" rel="stylesheet">
-        <script src="js/connector.js" type="text/javascript"></script>
+        <script src="app.js" defer></script>
     </head>
     <body>
         <h1 class="dotgothic16-regular">UnperishedFoods Music Library</h1>
@@ -19,8 +19,15 @@
         <p class="subheader-p">Here you can find all the music I've written, organized and downloadable!</p>
         <div class="input-field">
             <p class="subheader-p">Enter Access Code:</p>
-            <input type="text" class="input-field" id="access-token">
+            <form id="auth-form">
+                <label for="access-code"></label>
+                <input type="password" class="input-field" id="access-code" required autocomplete="off">
+                <button type="submit">Open the Vault</button>
+            </form>
         </div>
         <p class="subtext-p">By using these files, you agree to adhere to the copyright licenses of the attached files.</p>
+        <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en">CC-BY-NC-SA 4.0</a>
+        <p id="status" role="status"></p>
+        <ul id="file-list" hidden></ul>
     </body>
 </html>

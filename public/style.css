@@ -28,8 +28,8 @@ hr {
 }
 
 .subheader-p {
-    align-self: center;
-    text-align: center;
+    align-self: left;
+    text-align: left;
     font-family: "DM Sans", sans-serif;
     font-optical-sizing: auto;
     font-weight: 500;
