@@ -1,5 +1,5 @@
 body {
-    background-color: #15799a;
+    background-color: #4688b1;
 }
 
 h1 {
@@ -100,4 +100,8 @@ input {
     border: none;
     border-radius: 2px;
     background-color: #0ddd75;
+}
+
+#head {
+    filter: drop-shadow(2px 2px 0px rgba(41, 211, 92, 0.521));
 }
