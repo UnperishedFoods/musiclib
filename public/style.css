@@ -28,13 +28,23 @@ hr {
 }
 
 .subheader-p {
+    align-self: center;
+    text-align: center;
+    font-family: "DM Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 1.5rem;
+}
+
+.subsubheader-p {
     align-self: left;
     text-align: left;
     font-family: "DM Sans", sans-serif;
     font-optical-sizing: auto;
     font-weight: 500;
     font-style: normal;
-    font-size: 1.5rem;
+    font-size: 1.25rem;
 }
 
 .input-field {
@@ -45,4 +55,49 @@ hr {
 .subtext-p {
     font-size: 0.75rem;
     font-family: "DM Sans", sans-serif;
+}
+
+a {
+    color: #0ddd75;
+    transition: 0.3s ease;
+    font-family: "DM Sans", sans-serif;
+}
+
+a:hover {
+    color: #30d5c7;
+}
+
+ul {
+    font-family: "DM Sans", sans-serif;
+}
+
+#status {
+    font-family: "DM Sans", sans-serif;
+}
+
+#open-sesame {
+    background-color:  #0ddd75;
+    font-family: "DM Sans", sans-serif;
+    border: none;
+    border-radius: 4px;
+    transition: 0.3s ease;
+}
+
+#open-sesame:hover {
+    background-color: #30d5c7
+}
+
+#open-sesame:focus-within {
+    background-color: #30d5c79a
+}
+
+ul li::marker {
+    content: "| > ";
+    color: #0ddd75;
+}
+
+input {
+    border: none;
+    border-radius: 2px;
+    background-color: #0ddd75;
 }
